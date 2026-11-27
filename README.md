@@ -11,3 +11,7 @@
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
+
+<p align="center">
+  <img src="assets/boot-sequence-dark.gif" alt="Boot sequence" />
+</p>
