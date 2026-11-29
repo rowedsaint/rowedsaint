@@ -42,5 +42,3 @@ for collaborations, freelance work or questions, find me here.
 | <img src="https://cdn.simpleicons.org/discord/888888" width="16" height="16" alt=""> &nbsp;discord | `rowedsaint` |
 
 <br>
-
-<div align="center"><sub>not a lot, just forever</sub></div>
