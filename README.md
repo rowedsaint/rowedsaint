@@ -29,50 +29,6 @@ Roblox game developer and producer.
 
 <p align="right"><a href="https://www.roblox.com/games/101716225967171/Oxfordshire-County-Beta">play on roblox ↗</a></p>
 
-### development
-
-map design and building in roblox studio.
-
-<table>
-  <tr>
-    <td colspan="2"><img src="assets/maps/map-01-2026-08-28.jpg" alt="roblox map, aug 2026" width="100%"><br><sub>aug 2026</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/maps/map-02-2026-04-09.jpg" alt="roblox map, apr 2026" width="100%"><br><sub>apr 2026</sub></td>
-    <td width="50%"><img src="assets/maps/map-03-2026-01-02.jpg" alt="roblox map, jan 2026" width="100%"><br><sub>jan 2026</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/maps/map-04-2025-12-29.jpg" alt="roblox map, dec 2025" width="100%"><br><sub>dec 2025</sub></td>
-    <td width="50%"><img src="assets/maps/map-05-2025-10-25.jpg" alt="roblox map, oct 2025" width="100%"><br><sub>oct 2025</sub></td>
-  </tr>
-</table>
-
-<details>
-<summary>more maps</summary>
-<br>
-<table>
-  <tr>
-    <td width="50%"><img src="assets/maps/map-06-2025-10-12.jpg" alt="roblox map, oct 2025" width="100%"><br><sub>oct 2025</sub></td>
-    <td width="50%"><img src="assets/maps/map-07-2025-10-12.jpg" alt="roblox map, oct 2025" width="100%"><br><sub>oct 2025</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/maps/map-08-2025-10-07.jpg" alt="roblox map, oct 2025" width="100%"><br><sub>oct 2025</sub></td>
-    <td width="50%"><img src="assets/maps/map-09-2025-07-31.jpg" alt="roblox map, jul 2025" width="100%"><br><sub>jul 2025</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/maps/map-10-2025-06-14.jpg" alt="roblox map, jun 2025" width="100%"><br><sub>jun 2025</sub></td>
-    <td width="50%"><img src="assets/maps/map-11-2025-05-10.jpg" alt="roblox map, may 2025" width="100%"><br><sub>may 2025</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/maps/map-12-2025-05-09.jpg" alt="roblox map, may 2025" width="100%"><br><sub>may 2025</sub></td>
-    <td width="50%"><img src="assets/maps/map-13-2025-05-07.jpg" alt="roblox map, may 2025" width="100%"><br><sub>may 2025</sub></td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="assets/maps/map-14-2025-05-04.jpg" alt="roblox map, may 2025" width="100%"><br><sub>may 2025</sub></td>
-  </tr>
-</table>
-</details>
-
 <br>
 
 ## contact
@@ -81,9 +37,9 @@ for collaborations, freelance work or questions, find me here.
 
 | | |
 |---|---|
-| github | [rowedsaint ↗](https://github.com/rowedsaint) |
-| roblox | [rowedsaint ↗](https://www.roblox.com/users/2362598697/profile) |
-| discord | `rowedsaint` |
+| <img src="https://cdn.simpleicons.org/github/888888" width="16" height="16" alt=""> &nbsp;github | [rowedsaint ↗](https://github.com/rowedsaint) |
+| <img src="https://cdn.simpleicons.org/roblox/888888" width="16" height="16" alt=""> &nbsp;roblox | [rowedsaint ↗](https://www.roblox.com/users/2362598697/profile) |
+| <img src="https://cdn.simpleicons.org/discord/888888" width="16" height="16" alt=""> &nbsp;discord | `rowedsaint` |
 
 <br>
 
