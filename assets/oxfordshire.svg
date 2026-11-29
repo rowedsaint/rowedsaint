@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" role="img" aria-label="Oxfordshire County, owner. 5.48m game visits, 323.6k group members, 15.8k favorites, 50 players per server. stats as of 29 nov 2026">
+  <style>
+    :root { --card: #f7f7f7; --fg: #111; --muted: #666; --soft: #888; --faint: #aaa; --chip: #fff; }
+    @media (prefers-color-scheme: dark) { :root { --card: #161b22; --fg: #f2f2f2; --muted: #a3a3a3; --soft: #8b8b8b; --faint: #6e7681; --chip: #21262d; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
+    .card { fill: var(--card); }
+    .chip { fill: var(--chip); }
+    .tag { fill: var(--soft); font-size: 11px; letter-spacing: 1.2px; }
+    .name { fill: var(--fg); font-size: 26px; font-weight: 500; letter-spacing: -0.3px; }
+    .desc { fill: var(--muted); font-size: 16px; }
+    .num { fill: var(--fg); font-size: 30px; font-weight: 500; letter-spacing: -0.6px; }
+    .lab { fill: var(--soft); font-size: 14px; }
+    .asof { fill: var(--faint); font-size: 13px; }
+    .rise { opacity: 0; animation: rise 1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); filter: blur(5px); } to { opacity: 1; transform: none; filter: blur(0); } }
+    @media (prefers-reduced-motion: reduce) { .rise { animation-duration: 0.01s; } }
+  </style>
+  <rect class="card" x="0" y="0" width="840" height="290" rx="22"/>
+
+  <g class="rise" style="animation-delay:0.05s">
+    <rect class="chip" x="32" y="30" width="64" height="24" rx="12"/>
+    <text class="tag" x="64" y="46" text-anchor="middle">OWNER</text>
+    <text class="name" x="32" y="94">Oxfordshire County</text>
+    <text class="desc" x="32" y="124">a uk driving and roleplay sim set in the oxfordshire countryside, currently in beta.</text>
+  </g>
+
+  <g class="rise" style="animation-delay:0.25s"><text class="num" x="32" y="190">5.48m</text><text class="lab" x="32" y="214">game visits</text></g>
+  <g class="rise" style="animation-delay:0.37s"><text class="num" x="232" y="190">323.6k</text><text class="lab" x="232" y="214">group members</text></g>
+  <g class="rise" style="animation-delay:0.49s"><text class="num" x="432" y="190">15.8k</text><text class="lab" x="432" y="214">favorites</text></g>
+  <g class="rise" style="animation-delay:0.61s"><text class="num" x="632" y="190">50</text><text class="lab" x="632" y="214">players per server</text></g>
+
+  <text class="asof rise" style="animation-delay:0.75s" x="32" y="260">stats as of 29 nov 2026</text>
+</svg>
