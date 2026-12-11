@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://open.spotify.com/track/11hEwcy9LMEvzAlOYAFhkK"><img src="assets/header.svg" alt="hello, i'm rowed. building worlds on roblox, one game at a time. now playing: not a lot, just forever by adrianne lenker" width="100%"></a>
+<a href="https://open.spotify.com/track/11hEwcy9LMEvzAlOYAFhkK"><img src="assets/header.svg" alt="hello, i'm rowed. building worlds on roblox and some other stuff. now playing: not a lot, just forever by adrianne lenker" width="100%"></a>
 
 [about](#about) &nbsp;·&nbsp; [work](#work) &nbsp;·&nbsp; [contact](#contact)
 
@@ -10,7 +10,7 @@
 
 ## about
 
-I build and ship games on the Roblox platform. My work covers both sides of production: writing the systems and gameplay code, and keeping the team, schedule and scope on track so the game actually finishes and grows after launch.
+I build and ship games on the Roblox platform. My work covers both sides of production: writing the systems and gameplay code, and keeping the team, schedule and scope on track so the game actually finishes and grows after launch. I also enjoy smaller projects next to Roblox game development
 
 <br>
 
