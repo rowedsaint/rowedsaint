@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="hello, i'm rowed. a hobby developer making calm things for the browser. now playing: not a lot, just forever by adrianne lenker">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="hello, i'm rowed. building worlds on roblox and calm things for the browser. now playing: not a lot, just forever by adrianne lenker">
   <style>
     :root { --fg: #111; --muted: #666; --soft: #888; --pill: #ffffff; --line: #ececec; }
     @media (prefers-color-scheme: dark) { :root { --fg: #f2f2f2; --muted: #a3a3a3; --soft: #8b8b8b; --pill: #1b1f24; --line: #30363d; } }
@@ -62,5 +62,5 @@
   </g>
 
   <text class="title rise d2" x="420" y="180" text-anchor="middle">hello, i'm rowed</text>
-  <text class="tag rise d3" x="420" y="225" text-anchor="middle">a hobby developer making calm things for the browser</text>
+  <text class="tag rise d3" x="420" y="225" text-anchor="middle">building worlds on roblox and calm things for the browser</text>
 </svg>
