@@ -10,7 +10,7 @@
 
 ## about
 
-I build and ship games on the Roblox platform. My work covers both sides of production: writing the systems and gameplay code, and keeping the team, schedule and scope on track so the game actually finishes and grows after launch. I also enjoy smaller projects next to Roblox game development
+I build and ship games on the Roblox platform. My work covers both sides of production: writing the systems and gameplay code, and keeping the team, schedule and scope on track so the game actually finishes and grows after launch. I also enjoy smaller projects next to Roblox game development.
 
 <br>
 
