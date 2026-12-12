@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360" role="img" aria-label="About: hobby developer. I build things for fun and for myself. One main project, more on the way. I like things that feel calm and clean. Ideas and feedback are always welcome.">
   <style>
     text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
-    .label { fill: #ffb648; font-size: 11px; font-weight: 600; letter-spacing: 3px; }
     .h { fill: #f3efe8; font-size: 26px; font-weight: 700; letter-spacing: -0.5px; }
     .body { fill: #c9c3d2; font-size: 15px; }
     .muted { fill: #9d97a8; font-size: 13px; }
@@ -27,8 +26,7 @@
     <rect width="420" height="360" filter="url(#grain)" opacity="0.07"/>
   </g>
   <rect x="0.5" y="0.5" width="419" height="359" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
-  <rect x="24" y="26" width="18" height="2" rx="1" fill="#ff3355"/>
-  <text class="label" x="50" y="31">01 — ABOUT</text>
+  <g transform="translate(0 -16)">
   <text class="h" x="24" y="96">hobby developer</text>
   <text x="24" y="124" font-size="26" font-weight="700" fill="url(#neon)">for the fun of it.</text>
   <g class="body">
@@ -36,5 +34,6 @@
     <circle cx="30" cy="222" r="3" fill="#ffb648"/><text x="44" y="227">one main project, more on the way</text>
     <circle cx="30" cy="260" r="3" fill="#e83e8c"/><text x="44" y="265">i like things that feel calm and clean</text>
     <circle cx="30" cy="298" r="3" fill="#5fd3ff"/><text x="44" y="303">ideas and feedback always welcome</text>
+  </g>
   </g>
 </svg>
