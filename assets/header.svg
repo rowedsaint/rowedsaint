@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="hello, i'm rowed. building worlds on roblox, one game at a time. now playing: not a lot, just forever by adrianne lenker">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="hello, i'm rowed. a hobby developer making calm things for the browser. now playing: not a lot, just forever by adrianne lenker">
   <style>
     :root { --fg: #111; --muted: #666; --soft: #888; --pill: #ffffff; --line: #ececec; }
     @media (prefers-color-scheme: dark) { :root { --fg: #f2f2f2; --muted: #a3a3a3; --soft: #8b8b8b; --pill: #1b1f24; --line: #30363d; } }
     text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-    .title { fill: var(--fg); font-size: 44px; font-weight: 500; letter-spacing: -0.5px; }
+    .title { fill: url(#brand); font-size: 44px; font-weight: 500; letter-spacing: -0.5px; }
     .tag { fill: var(--muted); font-size: 19px; }
     .song { fill: var(--fg); font-size: 15px; font-weight: 500; }
     .artist { fill: var(--soft); font-size: 14px; }
@@ -19,6 +19,12 @@
     @media (prefers-reduced-motion: reduce) { .disc, .bar { animation: none; } .rise { animation-duration: 0.01s; } }
   </style>
   <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5b8cff"/>
+      <stop offset="0.35" stop-color="#8e7cf0"/>
+      <stop offset="0.65" stop-color="#c77de0"/>
+      <stop offset="1" stop-color="#ff7ac6"/>
+    </linearGradient>
     <clipPath id="round"><circle cx="0" cy="0" r="22"/></clipPath>
     <radialGradient id="grooves" cx="0.5" cy="0.5" r="0.5">
       <stop offset="0" stop-color="#000" stop-opacity="0"/>
@@ -56,5 +62,5 @@
   </g>
 
   <text class="title rise d2" x="420" y="180" text-anchor="middle">hello, i'm rowed</text>
-  <text class="tag rise d3" x="420" y="225" text-anchor="middle">building worlds on roblox, one game at a time</text>
+  <text class="tag rise d3" x="420" y="225" text-anchor="middle">a hobby developer making calm things for the browser</text>
 </svg>
