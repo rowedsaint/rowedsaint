@@ -1,10 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="hi, i'm rowed. hobby developer, i build things for fun. stack: html, css, javascript, c#, mysql, php, luau. now playing: not a lot, just forever by adrianne lenker">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 232" width="840" height="232" role="img" aria-label="hi, i'm rowed. hobby developer, i build things for fun. now playing: not a lot, just forever by adrianne lenker">
   <style>
     text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
     .title { font-size: 54px; font-weight: 700; letter-spacing: -1.5px; }
     .sub { fill: #b9b3c4; font-size: 19px; }
-    .chip rect { fill: #ffffff; fill-opacity: 0.05; stroke: #ffffff; stroke-opacity: 0.14; }
-    .chip text { fill: #ece7df; font-size: 13px; }
     .song { fill: #f3efe8; font-size: 14px; font-weight: 600; }
     .artist { fill: #9d97a8; font-size: 12px; }
     .drift { animation: drift 14s ease-in-out infinite alternate; }
@@ -20,20 +18,20 @@
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0b11"/><stop offset="1" stop-color="#16111c"/></linearGradient>
     <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3efe8"/><stop offset="0.55" stop-color="#ff8fa3"/><stop offset="1" stop-color="#ff3355"/></linearGradient>
     <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
-    <clipPath id="frame"><rect width="840" height="300" rx="22"/></clipPath>
+    <clipPath id="frame"><rect width="840" height="232" rx="22"/></clipPath>
     <clipPath id="round"><circle r="18"/></clipPath>
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="840" height="300" fill="url(#bg)"/>
+    <rect width="840" height="232" fill="url(#bg)"/>
     <g filter="url(#blur)">
       <circle class="drift" cx="110" cy="0" r="120" fill="#4a5cff" opacity="0.35"/>
       <circle class="drift2" cx="770" cy="40" r="130" fill="#ff3355" opacity="0.45"/>
-      <circle class="drift" cx="600" cy="300" r="120" fill="#e83e8c" opacity="0.35"/>
-      <circle class="drift2" cx="420" cy="320" r="70" fill="#ffb648" opacity="0.25"/>
+      <circle class="drift" cx="600" cy="240" r="120" fill="#e83e8c" opacity="0.35"/>
+      <circle class="drift2" cx="420" cy="260" r="70" fill="#ffb648" opacity="0.25"/>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="839" height="299" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+  <rect x="0.5" y="0.5" width="839" height="231" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
 
   <!-- now playing -->
   <rect x="40" y="36" width="276" height="52" rx="26" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
@@ -52,14 +50,7 @@
     <rect class="bar b3" x="12" y="0" width="3" height="18" rx="1.5"/>
   </g>
 
-  <text class="title" x="38" y="164" fill="url(#neon)">hi, i'm rowed</text>
-  <text class="sub" x="40" y="200">hobby developer · i build things for fun</text>
+  <text class="title" x="38" y="158" fill="url(#neon)">hi, i'm rowed</text>
+  <text class="sub" x="40" y="194">hobby developer · i build things for fun</text>
 
-  <g class="chip"><rect x="40" y="226" width="58" height="30" rx="15"/><text x="69" y="246" text-anchor="middle">html</text></g>
-  <g class="chip"><rect x="108" y="226" width="51" height="30" rx="15"/><text x="133.5" y="246" text-anchor="middle">css</text></g>
-  <g class="chip"><rect x="169" y="226" width="43" height="30" rx="15"/><text x="190.5" y="246" text-anchor="middle">js</text></g>
-  <g class="chip"><rect x="222" y="226" width="43" height="30" rx="15"/><text x="243.5" y="246" text-anchor="middle">c#</text></g>
-  <g class="chip"><rect x="275" y="226" width="66" height="30" rx="15"/><text x="308" y="246" text-anchor="middle">mysql</text></g>
-  <g class="chip"><rect x="351" y="226" width="51" height="30" rx="15"/><text x="376.5" y="246" text-anchor="middle">php</text></g>
-  <g class="chip"><rect x="412" y="226" width="58" height="30" rx="15"/><text x="441" y="246" text-anchor="middle">luau</text></g>
 </svg>
