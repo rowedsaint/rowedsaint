@@ -2,34 +2,23 @@
   <style>
     text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
     .title { font-size: 54px; font-weight: 700; letter-spacing: -1.5px; }
-    .sub { fill: #b9b3c4; font-size: 19px; }
+    .sub { fill: #9a9aa1; font-size: 19px; }
     .song { fill: #f3efe8; font-size: 14px; font-weight: 600; }
-    .artist { fill: #9d97a8; font-size: 12px; }
-    .drift { animation: drift 14s ease-in-out infinite alternate; }
-    .drift2 { animation: drift 18s ease-in-out infinite alternate-reverse; }
-    @keyframes drift { from { transform: translate(0, 0); } to { transform: translate(-36px, 18px); } }
+    .artist { fill: #9a9aa1; font-size: 12px; }
     .disc { transform-box: fill-box; transform-origin: center; animation: spin 4s linear infinite; }
     @keyframes spin { to { transform: rotate(360deg); } }
-    .bar { fill: #ff3355; transform-box: fill-box; transform-origin: bottom; animation: bar 1.1s ease-in-out infinite; }
+    .bar { fill: #c9c9ce; transform-box: fill-box; transform-origin: bottom; animation: bar 1.1s ease-in-out infinite; }
     .b2 { animation-delay: -0.4s; } .b3 { animation-delay: -0.8s; }
     @keyframes bar { 0%, 100% { transform: scaleY(0.25); } 50% { transform: scaleY(1); } }
   </style>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0b11"/><stop offset="1" stop-color="#16111c"/></linearGradient>
-    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3efe8"/><stop offset="0.55" stop-color="#ff8fa3"/><stop offset="1" stop-color="#ff3355"/></linearGradient>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141416"/><stop offset="1" stop-color="#141416"/></linearGradient>
     <clipPath id="frame"><rect width="840" height="232" rx="22"/></clipPath>
     <clipPath id="round"><circle r="18"/></clipPath>
   </defs>
 
   <g clip-path="url(#frame)">
     <rect width="840" height="232" fill="url(#bg)"/>
-    <g filter="url(#blur)">
-      <circle class="drift" cx="110" cy="0" r="120" fill="#4a5cff" opacity="0.35"/>
-      <circle class="drift2" cx="770" cy="40" r="130" fill="#ff3355" opacity="0.45"/>
-      <circle class="drift" cx="600" cy="240" r="120" fill="#e83e8c" opacity="0.35"/>
-      <circle class="drift2" cx="420" cy="260" r="70" fill="#ffb648" opacity="0.25"/>
-    </g>
   </g>
   <rect x="0.5" y="0.5" width="839" height="231" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
 
@@ -50,7 +39,7 @@
     <rect class="bar b3" x="12" y="0" width="3" height="18" rx="1.5"/>
   </g>
 
-  <text class="title" x="38" y="158" fill="url(#neon)">hi, i'm rowed</text>
+  <text class="title" x="38" y="158" fill="#f2f2f3">hi, i'm rowed</text>
   <text class="sub" x="40" y="194">hobby developer · i build things for fun</text>
 
 </svg>
